@@ -1,0 +1,13 @@
+josh@JF-HP:/mnt/c/Users/josh/OneDrive/Desktop/sem2/algs/working/assignment 1/versions/stage 1$ gccrun joshf_assign1_stage1 joshf_assign1_stage1.c 
+josh@JF-HP:/mnt/c/Users/josh/OneDrive/Desktop/sem2/algs/working/assignment 1/versions/stage 1$ ./joshf_assign1_stage1 < 
+../../tests/test1.txt
+Stage 1 
+=======
+read 5 candidates and 7 votes
+voter 7 preferences...
+    rank  1: Cheng
+    rank  2: Allyx
+    rank  3: Breyn
+    rank  4: Ellan
+    rank  5: Duc
+josh@JF-HP:/mnt/c/Users/josh/OneDrive/Desktop/sem2/algs/working/assignment 1/versions/stage 1$ 
